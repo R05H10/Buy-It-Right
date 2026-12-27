@@ -1,0 +1,67 @@
+{
+ "title": "Laptop for final-year project & learning programming, up to ₹55,000 (stretch ₹60,000)",
+ "headline": "HP 15 250R G10 (Core 3 100U, 16GB) at ₹47,500 is the pick — the only 16GB machine I found clearly inside budget",
+ "score": 60,
+ "summary": "Most 16GB laptops I found in December 2026 sit at ₹59,000–₹66,000, so your ₹55,000 ceiling is tight and the HP 15 250R G10 at ₹47,500 is the one clear in-budget 16GB option. The Lenovo IdeaPad Slim 3 at ₹59,499 is the better long-term machine if you use your stretch, and the ASUS Vivobook Go 15 at ₹66,000 is over even that. Prices move daily, so confirm the live price and stock before paying.",
+ "highlights": [
+  "HP 15 250R G10",
+  "₹47,500 seen",
+  "Battery life unverified"
+ ],
+ "items": [
+  {
+   "name": "HP 15 250R G10 (Intel Core 3 100U, 16GB, 512GB SSD)",
+   "link": "https://www.smartprix.com/laptops/16gb-ram-laptops-list",
+   "fit": 78,
+   "facts": "₹47,500 on Smartprix's 16GB price list (updated 22 Dec 2026); Core 3 100U hexa-core, 16GB DDR4, 512GB SSD, 15.6-inch FHD, Windows 11",
+   "good": "The only 16GB machine I found comfortably inside your ₹55,000 budget, leaving room for a mouse or a bag; 16GB and a 512GB SSD cover Python, web dev and browser tabs with video lectures.",
+   "watch": "I could not confirm battery life or weight from the listings I saw, and the price-list entry is dated Nov 2025 — verify both on the retailer page before paying.",
+   "link_dropped": false,
+   "general": true,
+   "verified": true,
+   "on_page": true,
+   "opened": true,
+   "wrong_page": false,
+   "price_unsure": false
+  },
+  {
+   "name": "Lenovo IdeaPad Slim 3 82RK0085IN (12th Gen Core i5, 16GB, 512GB SSD)",
+   "link": "https://www.smartprix.com/laptops/16gb-ram-laptops-list",
+   "fit": 68,
+   "facts": "₹59,499 on the same Smartprix 16GB price list; 12th Gen Core i5, 16GB RAM, 512GB SSD, Windows 11",
+   "good": "A full Core i5 with 16GB and a 512GB SSD, and the IdeaPad Slim 3 line is widely used for coding and heavy multitasking; it fits your ₹60,000 stretch.",
+   "watch": "It is ₹4,499 over your stated ₹55,000, and the price-list entry is dated Jul 2022, so the current price and stock need checking.",
+   "link_dropped": false,
+   "general": true,
+   "verified": true,
+   "on_page": true,
+   "opened": true,
+   "wrong_page": false,
+   "price_unsure": false
+  },
+  {
+   "name": "ASUS Vivobook Go 15 E1504FA-BQ2116WS (Ryzen 5, 16GB, 512GB SSD)",
+   "link": "https://www.smartprix.com/laptops/asus-vivobook-go-15-2026-e1504fa-bq2116ws-ppd12kmkxth1",
+   "fit": 55,
+   "facts": "₹66,000 on Flipkart (₹75,899 on Amazon) per Smartprix; Ryzen 5, 16GB RAM, 512GB SSD, 15.6-inch FHD, listed as thin and light",
+   "good": "A current 2026 model with 16GB and a 512GB SSD, and the older E1504FA variant is rated up to 6 hours of battery backup — the only battery figure I could find in this set.",
+   "watch": "₹66,000 is ₹11,000 over your ₹55,000 budget and ₹6,000 over your stretch, so it is only worth it if the price drops.",
+   "link_dropped": false,
+   "general": false,
+   "verified": true,
+   "on_page": true,
+   "opened": true,
+   "wrong_page": false,
+   "price_unsure": true
+  }
+ ],
+ "actions": [
+  "Open the retailer page and confirm the live price and that it is in stock — the listings I saw carry older dates and prices change daily.",
+  "Check the stated battery life and weight on the product page; I could not verify either for the HP 15 250R G10, and six hours plus easy daily carrying were your two hard requirements.",
+  "Confirm the RAM is 16GB on the exact SKU you order (some HP 15 and IdeaPad listings ship with 8GB under a similar name).",
+  "Check the keyboard and screen size in person if you can — a 15.6-inch panel is easier for code but heavier to carry to college every day."
+ ],
+ "sources": [],
+ "question": "What should I buy?",
+ "made": "25 December 2026"
+}
